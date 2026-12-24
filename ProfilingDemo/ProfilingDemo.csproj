@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>ProfilingDemo</RootNamespace>
+    <AssemblyName>ProfilingDemo</AssemblyName>
+
+    <!--
+      Profiling note:
+      Release builds turn compiler optimizations ON, which is what you want when
+      measuring real performance. Always profile in Release, not Debug.
+    -->
+    <Optimize Condition="'$(Configuration)' == 'Release'">true</Optimize>
+  </PropertyGroup>
+
+</Project>
